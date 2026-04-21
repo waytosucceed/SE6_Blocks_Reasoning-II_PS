@@ -1,0 +1,176 @@
+{
+  "heading": "SE6_Blocks Reasoning II",
+  "topics": [
+    {
+      "heading": "Blocks Reasoning II",
+      "questions": [
+
+ 
+  
+  {
+    "questionNo": 1,
+    "story": "Six participants — Oliver, Noah, Sophia, Liam, Lucas and Emma — took part in a debate competition.<br><br> <ul><li>Among them, two are female participants</li><li>Lucas and his unmarried sister are first-time participants</li><li>Sophia's husband also took part and was the winner last year</li><li>Oliver and Noah were the runners-up last year</li><li>This year's winner is neither a newcomer nor last year's winner</li><li>Noah had to leave the debate midway due to an emergency</li><li>Sophia scored more than Oliver but less than both Lucas and Emma</li><li>Noah scored fewer marks than his wife</li></ul>",
+    "question": "Who won the debate this year?",
+    "options": [
+      { "text": "Lucas" },
+      { "text": "Emma" },
+      { "text": "Sophia" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "story": "Six participants — Oliver, Noah, Sophia, Liam, Lucas and Emma — took part in a debate competition.<br><br> <ul><li>Among them, two are female participants</li><li>Lucas and his unmarried sister are first-time participants</li><li>Sophia's husband also took part and was the winner last year</li><li>Oliver and Noah were the runners-up last year</li><li>This year's winner is neither a newcomer nor last year's winner</li><li>Noah had to leave the debate midway due to an emergency</li><li>Sophia scored more than Oliver but less than both Lucas and Emma</li><li>Noah scored fewer marks than his wife</li></ul>",
+    "question": "Who is Lucas's sister?",
+    "options": [
+      { "text": "Sophia" },
+      { "text": "Emma" },
+      { "text": "Oliver" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "story": "Six participants — Oliver, Noah, Sophia, Liam, Lucas and Emma — took part in a debate competition.<br><br> <ul><li>Among them, two are female participants</li><li>Lucas and his unmarried sister are first-time participants</li><li>Sophia's husband also took part and was the winner last year</li><li>Oliver and Noah were the runners-up last year</li><li>This year's winner is neither a newcomer nor last year's winner</li><li>Noah had to leave the debate midway due to an emergency</li><li>Sophia scored more than Oliver but less than both Lucas and Emma</li><li>Noah scored fewer marks than his wife</li></ul>",
+    "question": "Who secured the second position (runner-up) this year?",
+    "options": [
+      { "text": "Emma" },
+      { "text": "Sophia" },
+      { "text": "Oliver" },
+      { "text": "Noah" }
+    ],
+    "answer": 2
+  },
+   {
+    "questionNo": 4,
+    "question": "Four stacks of books A, B, C and D are placed on four different tables.<br><br><b>Stack A</b>: 12 books, each 8 cm thick, table height = 100 cm<br> <b>Stack B</b>: 10 books, each 9 cm thick, table height = 110 cm<br><b>Stack C</b>: 8 books, each 12 cm thick, table height = 105 cm<br><b>Stack D</b>: 9 books, each 11 cm thick, table height = 95 cm<br><br>What is the descending order of heights of the stacks from the ground?",
+    "options": [
+      {
+        "text": "C, B, D, A"
+      },
+      {
+        "text": "B, C, D, A"
+      },
+      {
+        "text": "C, D, B, A"
+      },
+      {
+        "text": "C, B, A, D"
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Four stacks of books A, B, C and D are placed on four different tables.<br><br> <b>Stack A</b>: 11 books, each 9 cm thick, table height = 100 cm<br> <b>Stack B</b>: 10 books, each 10 cm thick, table height = 100 cm<br> <b>Stack C</b>: 9 books, each 12 cm thick, table height = 92 cm<br> <b>Stack D</b>: 8 books, each 11 cm thick, table height = 104 cm<br><br>Excluding the top book in each stack, which two stacks have exactly equal height from the ground?",
+    "options": [
+      {
+        "text": "A and B"
+      },
+      {
+        "text": "B and C"
+      },
+      {
+        "text": "C and D"
+      },
+      {
+        "text": "A and D"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "story": "Six authors — A, B, C, D, E and F — are scheduled from April to September (one per month).<br><br><b>Conditions:</b><br>• A must come before E<br>• C only comes in May<br>• D must come immediately before or after E",
+    "question": "If F is scheduled in August, when must A be scheduled?",
+    "options": [
+      { "text": "April" },
+      { "text": "May" },
+      { "text": "June" },
+      { "text": "July" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "story": "Six authors — A, B, C, D, E and F — are scheduled from April to September (one per month).<br><br><b>Conditions:</b><br>• A must come before E<br>• C only comes in May<br>• D must come immediately before or after E",
+    "question": "If D is scheduled in July, what is the latest month A can be scheduled?",
+    "options": [
+      { "text": "April" },
+      { "text": "May" },
+      { "text": "June" },
+      { "text": "August" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "story": "Six authors — A, B, C, D, E and F — are scheduled from April to September (one per month).<br><br><b>Conditions:</b><br>• A must come before E<br>• C only comes in May<br>• D must come immediately before or after E",
+    "question": "Which author can be scheduled in May?",
+    "options": [
+      { "text": "Author A" },
+      { "text": "Author B" },
+      { "text": "Author C" },
+      { "text": "Author D" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "story": "Six authors — A, B, C, D, E and F — are scheduled from April to September (one per month).<br><br><b>Conditions:</b><br>• A must come before E<br>• C only comes in May<br>• D must come immediately before or after E",
+    "question": "If F is scheduled in August, how many valid schedules are possible?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "story": "Seven subjects — Literature, Sociology, Archaeology, Neuroscience, Accounting, Zoology, and Physical Chemistry — must be scheduled in seven one-hour periods, starting at 9:00 a.m.<br><br><b>Conditions:</b><br>• Literature must be scheduled in the first period (9:00–10:00 a.m.)<br>• Archaeology must be scheduled after both Sociology and Neuroscience<br>• Accounting, Zoology, and Physical Chemistry must be scheduled in consecutive periods, but not necessarily in that order",
+    "question": "Which of the following must be true about the order of subjects?",
+    "options": [
+      { "text": "Sociology is scheduled after Literature" },
+      { "text": "Sociology is scheduled after Zoology" },
+      { "text": "Accounting is scheduled after Zoology" },
+      { "text": "Accounting is scheduled after Physical Chemistry" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "story": "Seven subjects — Literature, Sociology, Archaeology, Neuroscience, Accounting, Zoology, and Physical Chemistry — must be scheduled in seven one-hour periods, starting at 9:00 a.m.<br><br><b>Conditions:</b><br>• Literature must be scheduled in the first period (9:00–10:00 a.m.)<br>• Archaeology must be scheduled after both Sociology and Neuroscience<br>• Accounting, Zoology, and Physical Chemistry must be scheduled in consecutive periods, but not necessarily in that order",
+    "question": "Which of the following sequences of three consecutive periods is possible?",
+    "options": [
+      { "text": "Literature, Neuroscience, Archaeology" },
+      { "text": "Archaeology, Sociology, Zoology" },
+      { "text": "Neuroscience, Accounting, Literature" },
+      { "text": "Physical Chemistry, Zoology, Neuroscience" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "story": "Seven subjects — Literature, Sociology, Archaeology, Neuroscience, Accounting, Zoology, and Physical Chemistry — must be scheduled in seven one-hour periods, starting at 9:00 a.m.<br><br><b>Conditions:</b><br>• Literature must be scheduled in the first period (9:00–10:00 a.m.)<br>• Archaeology must be scheduled after both Sociology and Neuroscience<br>• Accounting, Zoology, and Physical Chemistry must be scheduled in consecutive periods, but not necessarily in that order",
+    "question": "If Zoology is scheduled at 3:00 p.m., then Archaeology must be scheduled at?",
+    "options": [
+      { "text": "10:00 a.m." },
+      { "text": "11:00 a.m." },
+      { "text": "12:00 noon" },
+      { "text": "1:00 p.m." }
+    ],
+    "answer": 2
+  }
+
+
+]
+
+
+
+    }
+  ]
+}
